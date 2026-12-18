@@ -57,6 +57,16 @@ Jindong Wang, Yiqiang Chen, <b>Wenjie Feng</b>, Han Yu, Meiyu Huang, Qiang Yang.
 
 # Conference
 
+<b>[C] CAD-WAM: Anticipating Geometry for Text-to-CAD Generation. </b> <br>
+Zhengyang Li, Weijie Zheng, Yuxin Cui, Sijie Wang, <b>Wenjie Feng</b>, Qiyu Kang. <br>
+<i> The Fifteenth International Conference on Learning Representations, ICLR 2027. </i> <br>
+[ paper | code | bib ]
+
+<b>[C] Activation Steering Induces Emergent Misalignment: A More Comprehensive Evaluation. </b> <br>
+Qi Cao, Jian Lou, Meiting Liu, <b>Wenjie Feng</b>, Dan Li, See-Kiong Ng, Anh Tuan Luu. <br>
+<i> The Fifteenth International Conference on Learning Representations, ICLR 2027. </i> <br>
+[ paper | code | bib ]		
+
 <b>[C] TSQAgent: Rating Time Series Data Quality via Dedicated Agentic Reasoning. </b> <br>
 Shunyu Wu, Dan Li, Haozheng Ye, Weibin Feng, Jian Lou, Bo Zhang, <b>Wenjie Feng</b>, Chenjuan Guo, See-Kiong Ng. <br>
 <i> Proceedings of the 40th Conference on Neural Information Processing Systems, NeurIPS 2026. <b>(Spotlight)</b> </i> <br>
